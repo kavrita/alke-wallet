@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1">
+
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.7/dist/css/bootstrap.min.css" rel="stylesheet">
+
+<link rel="stylesheet" href="css/style.css">
+
+<title>Menú Principal</title>
+
+</head>
+
+<body>
+
+<div class="container mt-4">
+
+<div class="card p-4">
+
+<h2>🏠 Menú Principal</h2>
+
+<h3>Saldo disponible: <span id="saldo"></span></h3>
+
+<a class="btn btn-primary nav-btn" href="deposit.html">
+
+💰 Depositar
+
+</a>
+
+<a class="btn btn-success nav-btn" href="sendmoney.html">
+
+💸 Transferir
+
+</a>
+
+<a class="btn btn-dark nav-btn" href="transactions.html">
+
+📄 Movimientos
+
+</a>
+
+<button class="btn btn-warning nav-btn"
+
+onclick="eliminarHistorial()">
+
+🗑️ Eliminar historial
+
+</button>
+
+<button class="btn btn-danger nav-btn"
+
+onclick="reiniciarBilletera()">
+
+🔄 Reiniciar billetera e historial
+
+</button>
+
+</div>
+
+</div>
+
+<script src="js/script.js"></script>
+
+</body>
+
+</html>
